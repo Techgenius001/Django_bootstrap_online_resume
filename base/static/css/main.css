@@ -1,0 +1,17 @@
+body {
+  font-family: "poppins", sans-serif;
+  background-color: honeydew;
+  margin: 2rem 0;
+}
+
+img {
+  object-fit: cover;
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+
